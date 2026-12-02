@@ -1,6 +1,6 @@
 {
   "TW:2330": {
-    "trade_date": "2026-12-02",
+    "trade_date": "2026-12-01",
     "states": {
       "price_vs_ma20": "above",
       "price_vs_ma60": "below",
@@ -14,9 +14,9 @@
     }
   },
   "TW:2317": {
-    "trade_date": "2026-12-02",
+    "trade_date": "2026-12-01",
     "states": {
-      "price_vs_ma20": "below",
+      "price_vs_ma20": "above",
       "price_vs_ma60": "below",
       "ma20_vs_ma60": "bear",
       "ma60_vs_ma120": "bear",
