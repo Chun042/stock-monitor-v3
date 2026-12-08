@@ -1,20 +1,6 @@
 {
   "TW:2330": {
-    "trade_date": "2026-12-04",
-    "states": {
-      "price_vs_ma20": "above",
-      "price_vs_ma60": "below",
-      "ma20_vs_ma60": "bear",
-      "ma60_vs_ma120": "bear",
-      "rsi_zone": "偏強(50-70)",
-      "macd": "bull",
-      "kd": "K>D",
-      "volume": "normal",
-      "breakout20": false
-    }
-  },
-  "TW:2317": {
-    "trade_date": "2026-12-04",
+    "trade_date": "2026-12-08",
     "states": {
       "price_vs_ma20": "below",
       "price_vs_ma60": "below",
@@ -22,7 +8,21 @@
       "ma60_vs_ma120": "bear",
       "rsi_zone": "偏弱(30-50)",
       "macd": "bull",
-      "kd": "K>D",
+      "kd": "K<D",
+      "volume": "normal",
+      "breakout20": false
+    }
+  },
+  "TW:2317": {
+    "trade_date": "2026-12-08",
+    "states": {
+      "price_vs_ma20": "below",
+      "price_vs_ma60": "below",
+      "ma20_vs_ma60": "bear",
+      "ma60_vs_ma120": "bear",
+      "rsi_zone": "偏弱(30-50)",
+      "macd": "bull",
+      "kd": "K<D",
       "volume": "normal",
       "breakout20": false
     }
